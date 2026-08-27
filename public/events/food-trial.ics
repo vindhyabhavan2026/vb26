@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vindhya Bhavan Restaurant//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:food-trial-2026-05-13@vindhyabhavan.ae
+DTSTAMP:20260511T000000Z
+DTSTART;TZID=Asia/Dubai:20260513T180000
+DTEND;TZID=Asia/Dubai:20260513T230000
+SUMMARY:Vindhya Bhavan Restaurant, Food Trial
+DESCRIPTION:Pre-opening food trial. Come taste the menu from 6 PM onwards. All welcome.\n\nCall: +971 56 858 0788\nhttps://vindhyabhavan.ae/grand-opening
+LOCATION:Vindhya Bhavan Restaurant\, Shabiya ME-10\, near Al Surour Park\, Mohammed Bin Zayed City\, Abu Dhabi\, United Arab Emirates
+URL:https://vindhyabhavan.ae/grand-opening
+GEO:24.331322;54.535706
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

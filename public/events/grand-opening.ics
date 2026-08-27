@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vindhya Bhavan Restaurant//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:grand-opening-2026-05-14@vindhyabhavan.ae
+DTSTAMP:20260511T000000Z
+DTSTART;TZID=Asia/Dubai:20260514T120000
+DTEND;TZID=Asia/Dubai:20260514T150000
+SUMMARY:Vindhya Bhavan Restaurant, Grand Opening
+DESCRIPTION:Ribbon cutting at 12 Noon followed by lunch and chaat counter open all day. Pure vegetarian. All welcome.\n\nCall: +971 56 858 0788\nhttps://vindhyabhavan.ae/grand-opening
+LOCATION:Vindhya Bhavan Restaurant\, Shabiya ME-10\, near Al Surour Park\, Mohammed Bin Zayed City\, Abu Dhabi\, United Arab Emirates
+URL:https://vindhyabhavan.ae/grand-opening
+GEO:24.331322;54.535706
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
